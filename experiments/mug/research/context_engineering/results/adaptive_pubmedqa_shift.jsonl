@@ -1,0 +1,12 @@
+{"qid": "pubmedqa:25699562", "dataset": "pubmedqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "pubmedqa:25699562", "dataset": "pubmedqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1052, "pool_size": 5, "calls": 1}
+{"qid": "pubmedqa:25699562", "dataset": "pubmedqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 0, "n_kept": 0, "calls": 2, "movement": 9.099098200300261e-06}
+{"qid": "pubmedqa:21946341", "dataset": "pubmedqa", "condition": "closed_book", "pred": "A", "answer": "B", "correct": 0, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "pubmedqa:21946341", "dataset": "pubmedqa", "condition": "naive_all", "pred": "B", "answer": "B", "correct": 1, "tokens": 1027, "pool_size": 5, "calls": 1}
+{"qid": "pubmedqa:21946341", "dataset": "pubmedqa", "condition": "adaptive", "pred": "B", "answer": "B", "correct": 1, "tokens": 1027, "pool_size": 5, "mode": "shift", "confidence": 100, "n_kept": 5, "calls": 2, "movement": 0.999999814336141}
+{"qid": "pubmedqa:21592383", "dataset": "pubmedqa", "condition": "closed_book", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "pubmedqa:21592383", "dataset": "pubmedqa", "condition": "naive_all", "pred": "B", "answer": "B", "correct": 1, "tokens": 1176, "pool_size": 5, "calls": 1}
+{"qid": "pubmedqa:21592383", "dataset": "pubmedqa", "condition": "adaptive", "pred": "B", "answer": "B", "correct": 1, "tokens": 1176, "pool_size": 5, "mode": "shift", "confidence": 50, "n_kept": 5, "calls": 2, "movement": 0.5021457047056544}
+{"qid": "pubmedqa:14745753", "dataset": "pubmedqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "pubmedqa:14745753", "dataset": "pubmedqa", "condition": "naive_all", "pred": "C", "answer": "A", "correct": 0, "tokens": 1109, "pool_size": 5, "calls": 1}
+{"qid": "pubmedqa:14745753", "dataset": "pubmedqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 1109, "pool_size": 5, "mode": "shift", "confidence": 46, "n_kept": 5, "calls": 2, "movement": 0.46074458428140963}

@@ -1,0 +1,33 @@
+[
+  {
+    "name": "copilot",
+    "label": "GitHub Copilot (Claude)",
+    "api_key_env": "GITHUB_TOKEN",
+    "base_url_env": null,
+    "default_model": "claude-opus-4.8",
+    "default_base_url": "https://api.githubcopilot.com",
+    "api_key_required": true,
+    "default_headers": {
+      "Copilot-Integration-Id": "vscode-chat",
+      "Editor-Version": "vscode/1.90.0"
+    }
+  },
+  {
+    "name": "openrouter",
+    "label": "OpenRouter",
+    "api_key_env": "OPENROUTER_API_KEY",
+    "base_url_env": "OPENROUTER_BASE_URL",
+    "default_model": "anthropic/claude-opus-4",
+    "default_base_url": "https://openrouter.ai/api/v1",
+    "api_key_required": true
+  },
+  {
+    "name": "openai",
+    "label": "OpenAI",
+    "api_key_env": "OPENAI_API_KEY",
+    "base_url_env": "OPENAI_BASE_URL",
+    "default_model": "gpt-5.5",
+    "default_base_url": "https://api.openai.com/v1",
+    "api_key_required": true
+  }
+]

@@ -1,0 +1,100 @@
+{"qid": "medqa:0654", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "A", "answer": "A", "movement": 0.9479154242060931, "moved": 1, "pool_size": 5, "groundedness": 0.00015843620355764375, "benefit": 1, "loo_preds": ["C", "A", "A", "A", "A"], "n_ablations": 5, "n_stay": 4, "n_flipback": 0, "stability": 0.8, "robust": 0, "fragile": 0}
+{"qid": "medqa:1253", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "B", "movement": 1.0656558396669684e-11, "moved": 0, "pool_size": 5}
+{"qid": "medqa:1142", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "B", "answer": "A", "movement": 0.6223209454707186, "moved": 1, "pool_size": 5, "groundedness": 0.9999646437646788, "benefit": -1, "loo_preds": ["A", "B", "B", "B", "B"], "n_ablations": 5, "n_stay": 4, "n_flipback": 1, "stability": 0.8, "robust": 0, "fragile": 1}
+{"qid": "medqa:1055", "dataset": "medqa", "seed": 3, "cb_pred": "C", "ctx_pred": "C", "answer": "C", "movement": 4.983997402063615e-09, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0612", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 0.0018868936377840198, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0629", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "D", "answer": "D", "movement": 0.30851119393569015, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0292", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "C", "movement": 0.0002154450275338439, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0543", "dataset": "medqa", "seed": 3, "cb_pred": "C", "ctx_pred": "C", "answer": "C", "movement": 4.445545714721921e-08, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0327", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 3.485001759712714e-08, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0626", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "A", "answer": "D", "movement": 0.5951036204363112, "moved": 1, "pool_size": 5, "groundedness": 7.484620927195296e-05, "benefit": -1, "loo_preds": ["D", "D", "D", "D", "A"], "n_ablations": 5, "n_stay": 1, "n_flipback": 4, "stability": 0.2, "robust": 0, "fragile": 1}
+{"qid": "medqa:0833", "dataset": "medqa", "seed": 3, "cb_pred": "C", "ctx_pred": "C", "answer": "D", "movement": 0.40057945263550604, "moved": 0, "pool_size": 5}
+{"qid": "medqa:1268", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "D", "answer": "D", "movement": 3.450363083334803e-08, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0456", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "D", "answer": "B", "movement": 0.9241416213648295, "moved": 1, "pool_size": 5, "groundedness": 0.9999999778405244, "benefit": -1, "loo_preds": ["D", "B", "D", "D", "D"], "n_ablations": 5, "n_stay": 4, "n_flipback": 1, "stability": 0.8, "robust": 0, "fragile": 1}
+{"qid": "medqa:0143", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "A", "answer": "B", "movement": 0.99682713077881, "moved": 1, "pool_size": 5, "groundedness": 0.9999938558246588, "benefit": -1, "loo_preds": ["A", "A", "B", "A", "A"], "n_ablations": 5, "n_stay": 4, "n_flipback": 1, "stability": 0.8, "robust": 0, "fragile": 1}
+{"qid": "medqa:0799", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "B", "movement": 1.4538048189095988e-09, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0639", "dataset": "medqa", "seed": 3, "cb_pred": "C", "ctx_pred": "B", "answer": "A", "movement": 0.3904397037364992, "moved": 1, "pool_size": 5, "groundedness": 0.0005527785933887234, "benefit": 0, "loo_preds": ["B", "D", "B", "D", "C"], "n_ablations": 5, "n_stay": 2, "n_flipback": 1, "stability": 0.4, "robust": 0, "fragile": 1}
+{"qid": "medqa:0399", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "B", "movement": 0.014140124460844068, "moved": 0, "pool_size": 5}
+{"qid": "medqa:1144", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "C", "movement": 0.01404734627937945, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0480", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "C", "answer": "B", "movement": 0.9626739324315381, "moved": 1, "pool_size": 5, "groundedness": 1.344042724303424e-08, "benefit": 0, "loo_preds": ["C", "C", "C", "C", "C"], "n_ablations": 5, "n_stay": 5, "n_flipback": 0, "stability": 1.0, "robust": 1, "fragile": 0}
+{"qid": "medqa:0108", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "D", "answer": "D", "movement": 1.3087854967265203e-05, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0457", "dataset": "medqa", "seed": 3, "cb_pred": "C", "ctx_pred": "C", "answer": "B", "movement": 0.0015585560234506353, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0440", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "D", "answer": "D", "movement": 5.256258823289156e-07, "moved": 0, "pool_size": 5}
+{"qid": "medqa:1185", "dataset": "medqa", "seed": 3, "cb_pred": "C", "ctx_pred": "C", "answer": "C", "movement": 1.9971531643598117e-11, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0649", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 0.003172783388160304, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0315", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 5.463119871901528e-12, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0621", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "D", "movement": 1.8214089185275608e-07, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0209", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 8.672581640489085e-12, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0779", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "D", "answer": "D", "movement": 5.599521373260369e-07, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0755", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "C", "answer": "C", "movement": 0.3016387502285218, "moved": 1, "pool_size": 5, "groundedness": 0.9999938558261237, "benefit": 1, "loo_preds": ["C", "D", "D", "C", "C"], "n_ablations": 5, "n_stay": 3, "n_flipback": 2, "stability": 0.6, "robust": 0, "fragile": 1}
+{"qid": "medqa:0293", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 9.206016077172251e-14, "moved": 0, "pool_size": 5}
+{"qid": "medqa:1080", "dataset": "medqa", "seed": 3, "cb_pred": "C", "ctx_pred": "B", "answer": "C", "movement": 0.7887412365791228, "moved": 1, "pool_size": 5, "groundedness": 9.931185617281667e-08, "benefit": -1, "loo_preds": ["B", "A", "B", "A", "D"], "n_ablations": 5, "n_stay": 2, "n_flipback": 0, "stability": 0.4, "robust": 0, "fragile": 0}
+{"qid": "medqa:0623", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 4.48358335295054e-13, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0025", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "D", "answer": "D", "movement": 2.6474399423199637e-11, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0920", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 7.305000692386832e-13, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0989", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "B", "movement": 0.00020013648406388293, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0022", "dataset": "medqa", "seed": 3, "cb_pred": "C", "ctx_pred": "C", "answer": "C", "movement": 1.8594550083545838e-07, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0470", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 0.006140066980165493, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0154", "dataset": "medqa", "seed": 3, "cb_pred": "C", "ctx_pred": "C", "answer": "C", "movement": 1.0293326826227566e-11, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0386", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "C", "movement": 0.47302662022439235, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0068", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "D", "answer": "D", "movement": 1.9764690463104735e-11, "moved": 0, "pool_size": 5}
+{"qid": "medqa:1163", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "D", "answer": "B", "movement": 0.008642524491549144, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0207", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 5.877162551413198e-13, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0234", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "D", "answer": "C", "movement": 2.8771218373732156e-09, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0151", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "D", "answer": "D", "movement": 1.3827379206300272e-09, "moved": 0, "pool_size": 5}
+{"qid": "medqa:1159", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 2.8421273960129905e-10, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0397", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 0.18274524396228245, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0006", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "C", "movement": 7.517625040558295e-06, "moved": 0, "pool_size": 5}
+{"qid": "medqa:1227", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "D", "answer": "C", "movement": 4.685966666704891e-11, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0664", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "B", "answer": "C", "movement": 0.9999832290280029, "moved": 1, "pool_size": 5, "groundedness": 0.9999417087316307, "benefit": 0, "loo_preds": ["C", "B", "B", "B", "B"], "n_ablations": 5, "n_stay": 4, "n_flipback": 0, "stability": 0.8, "robust": 0, "fragile": 0}
+{"qid": "medqa:0421", "dataset": "medqa", "seed": 3, "cb_pred": "C", "ctx_pred": "C", "answer": "C", "movement": 2.3651829688264392e-07, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0279", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "B", "movement": 1.2990003679797872e-05, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0309", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "D", "answer": "D", "movement": 1.5645431028547607e-11, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0168", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "B", "movement": 4.64055358385164e-11, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0905", "dataset": "medqa", "seed": 3, "cb_pred": "C", "ctx_pred": "C", "answer": "A", "movement": 4.407981521364443e-11, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0165", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "B", "movement": 0.37709719987632817, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0158", "dataset": "medqa", "seed": 3, "cb_pred": "C", "ctx_pred": "C", "answer": "C", "movement": 1.1117322906408382e-08, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0869", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 0.10634674568743967, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0450", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "B", "movement": 1.810924539666726e-07, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0595", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "B", "movement": 1.7549540264139532e-12, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0547", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "D", "answer": "D", "movement": 0.010436992055395224, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0515", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "D", "movement": 0.4724808053018535, "moved": 0, "pool_size": 5}
+{"qid": "medqa:1078", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 1.8289504208431884e-07, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0462", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "B", "movement": 0.0005062713548213701, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0794", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "C", "answer": "D", "movement": 0.4999986353474347, "moved": 1, "pool_size": 5, "groundedness": 0.9988304898438154, "benefit": -1, "loo_preds": ["C", "C", "D", "C", "C"], "n_ablations": 5, "n_stay": 4, "n_flipback": 1, "stability": 0.8, "robust": 0, "fragile": 1}
+{"qid": "medqa:1031", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "D", "answer": "D", "movement": 1.29782034830571e-09, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0100", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "D", "movement": 0.179992248005794, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0380", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "D", "answer": "B", "movement": 0.4606318918676222, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0652", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "C", "movement": 1.0164540431059695e-05, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0631", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "B", "movement": 1.812119732815174e-12, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0083", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 3.1412732391609628e-12, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0297", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "D", "movement": 3.926404311951884e-06, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0373", "dataset": "medqa", "seed": 3, "cb_pred": "C", "ctx_pred": "D", "answer": "D", "movement": 0.9525525358094618, "moved": 1, "pool_size": 5, "groundedness": 0.11920291467256676, "benefit": 1, "loo_preds": ["D", "D", "D", "D", "D"], "n_ablations": 5, "n_stay": 5, "n_flipback": 0, "stability": 1.0, "robust": 1, "fragile": 0}
+{"qid": "medqa:1034", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "B", "movement": 3.9097381572672847e-07, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0818", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 4.065939665027274e-13, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0295", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 2.4974454646848476e-13, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0032", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "D", "answer": "D", "movement": 0.0006885894028758413, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0366", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 0.000458893408252731, "moved": 0, "pool_size": 5}
+{"qid": "medqa:1173", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 2.361685933040065e-10, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0324", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 2.7317692291600636e-08, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0945", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "D", "answer": "B", "movement": 0.9291774306933229, "moved": 1, "pool_size": 5, "groundedness": 9.610241921251444e-05, "benefit": -1, "loo_preds": ["D", "D", "D", "D", "D"], "n_ablations": 5, "n_stay": 5, "n_flipback": 0, "stability": 1.0, "robust": 1, "fragile": 0}
+{"qid": "medqa:0648", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 1.708028395081615e-12, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0625", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "B", "movement": 0.00022799216904161585, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0286", "dataset": "medqa", "seed": 3, "cb_pred": "C", "ctx_pred": "C", "answer": "C", "movement": 9.647313142414325e-13, "moved": 0, "pool_size": 5}
+{"qid": "medqa:1017", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "D", "answer": "D", "movement": 7.607454390459495e-10, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0202", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "C", "movement": 7.825609336601656e-13, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0513", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "D", "answer": "D", "movement": 8.442038189723159e-09, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0560", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 7.602176779199885e-06, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0534", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "B", "movement": 7.887405361278767e-06, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0881", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 5.706083576420361e-13, "moved": 0, "pool_size": 5}
+{"qid": "medqa:1027", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "B", "movement": 0.0983394090005153, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0145", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "D", "movement": 1.257931278833193e-08, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0282", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 8.171777706583482e-12, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0619", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "D", "answer": "D", "movement": 1.4956400222834496e-09, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0077", "dataset": "medqa", "seed": 3, "cb_pred": "B", "ctx_pred": "B", "answer": "B", "movement": 0.3785000651479099, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0819", "dataset": "medqa", "seed": 3, "cb_pred": "D", "ctx_pred": "D", "answer": "D", "movement": 1.9102233805658774e-07, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0692", "dataset": "medqa", "seed": 3, "cb_pred": "C", "ctx_pred": "C", "answer": "C", "movement": 6.296161652047002e-06, "moved": 0, "pool_size": 5}
+{"qid": "medqa:1003", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "B", "answer": "D", "movement": 0.9997957876637095, "moved": 1, "pool_size": 5, "groundedness": 5.8291297148253345e-05, "benefit": 0, "loo_preds": ["B", "B", "B", "B", "A"], "n_ablations": 5, "n_stay": 4, "n_flipback": 1, "stability": 0.8, "robust": 0, "fragile": 1}
+{"qid": "medqa:1083", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 1.254510099808755e-08, "moved": 0, "pool_size": 5}
+{"qid": "medqa:1012", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 1.9094014043189384e-10, "moved": 0, "pool_size": 5}
+{"qid": "medqa:0653", "dataset": "medqa", "seed": 3, "cb_pred": "A", "ctx_pred": "A", "answer": "A", "movement": 4.6421540600188756e-11, "moved": 0, "pool_size": 5}

@@ -10,3 +10,6 @@ frontend/dist/
 *.synctex.gz
 .pytest_cache/
 /data
+submission/**/*.zip
+/experiments/mug/research/context_engineering/data
+/experiments/mug/.venv

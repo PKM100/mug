@@ -1,0 +1,300 @@
+{"qid": "medqa:0107", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0107", "dataset": "medqa", "condition": "naive_all", "pred": null, "answer": "A", "correct": 0, "tokens": 889, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0107", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 88, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0278", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0278", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1205, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0278", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 80, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0135", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0135", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 953, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0135", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 96, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0481", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0481", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1115, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0481", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 95, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0442", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0442", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 1005, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0442", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 96, "n_kept": 0, "calls": 1}
+{"qid": "medqa:1147", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1147", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 941, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1147", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 88, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0857", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0857", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 1055, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0857", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 98, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0880", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0880", "dataset": "medqa", "condition": "naive_all", "pred": null, "answer": "C", "correct": 0, "tokens": 1007, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0880", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 75, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0178", "dataset": "medqa", "condition": "closed_book", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0178", "dataset": "medqa", "condition": "naive_all", "pred": "D", "answer": "D", "correct": 1, "tokens": 1122, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0178", "dataset": "medqa", "condition": "adaptive", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 88, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0167", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0167", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 1006, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0167", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 90, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0574", "dataset": "medqa", "condition": "closed_book", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0574", "dataset": "medqa", "condition": "naive_all", "pred": "B", "answer": "B", "correct": 1, "tokens": 823, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0574", "dataset": "medqa", "condition": "adaptive", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 98, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0675", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0675", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 1032, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0675", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 72, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0508", "dataset": "medqa", "condition": "closed_book", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0508", "dataset": "medqa", "condition": "naive_all", "pred": "B", "answer": "B", "correct": 1, "tokens": 1221, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0508", "dataset": "medqa", "condition": "adaptive", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 95, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0568", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0568", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1208, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0568", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 100, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0763", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0763", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1092, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0763", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 90, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0867", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0867", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1095, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0867", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 88, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0762", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0762", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 803, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0762", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 70, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0619", "dataset": "medqa", "condition": "closed_book", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0619", "dataset": "medqa", "condition": "naive_all", "pred": "D", "answer": "D", "correct": 1, "tokens": 1075, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0619", "dataset": "medqa", "condition": "adaptive", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 100, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0786", "dataset": "medqa", "condition": "closed_book", "pred": null, "answer": "D", "correct": 0, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0786", "dataset": "medqa", "condition": "naive_all", "pred": null, "answer": "D", "correct": 0, "tokens": 1068, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0786", "dataset": "medqa", "condition": "adaptive", "pred": null, "answer": "D", "correct": 0, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 0, "n_kept": 0, "calls": 1}
+{"qid": "medqa:1174", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "C", "correct": 0, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1174", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 1058, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1174", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "C", "correct": 0, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 70, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0006", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0006", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 1019, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0006", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 78, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0501", "dataset": "medqa", "condition": "closed_book", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0501", "dataset": "medqa", "condition": "naive_all", "pred": "D", "answer": "D", "correct": 1, "tokens": 1070, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0501", "dataset": "medqa", "condition": "adaptive", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 88, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0644", "dataset": "medqa", "condition": "closed_book", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0644", "dataset": "medqa", "condition": "naive_all", "pred": "B", "answer": "B", "correct": 1, "tokens": 1207, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0644", "dataset": "medqa", "condition": "adaptive", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 72, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0532", "dataset": "medqa", "condition": "closed_book", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0532", "dataset": "medqa", "condition": "naive_all", "pred": "B", "answer": "B", "correct": 1, "tokens": 1029, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0532", "dataset": "medqa", "condition": "adaptive", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 88, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0679", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "B", "correct": 0, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0679", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "B", "correct": 0, "tokens": 1120, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0679", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "B", "correct": 0, "tokens": 1120, "pool_size": 5, "mode": "full_fallback", "confidence": 62, "n_kept": 5, "calls": 3}
+{"qid": "medqa:0682", "dataset": "medqa", "condition": "closed_book", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0682", "dataset": "medqa", "condition": "naive_all", "pred": "D", "answer": "D", "correct": 1, "tokens": 1036, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0682", "dataset": "medqa", "condition": "adaptive", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 96, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0612", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0612", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1132, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0612", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 88, "n_kept": 0, "calls": 1}
+{"qid": "medqa:1234", "dataset": "medqa", "condition": "closed_book", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1234", "dataset": "medqa", "condition": "naive_all", "pred": "B", "answer": "B", "correct": 1, "tokens": 1139, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1234", "dataset": "medqa", "condition": "adaptive", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 88, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0821", "dataset": "medqa", "condition": "closed_book", "pred": "B", "answer": "C", "correct": 0, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0821", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 981, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0821", "dataset": "medqa", "condition": "adaptive", "pred": "B", "answer": "C", "correct": 0, "tokens": 981, "pool_size": 5, "mode": "full_fallback", "confidence": 60, "n_kept": 5, "calls": 3}
+{"qid": "medqa:0524", "dataset": "medqa", "condition": "closed_book", "pred": null, "answer": "B", "correct": 0, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0524", "dataset": "medqa", "condition": "naive_all", "pred": null, "answer": "B", "correct": 0, "tokens": 1117, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0524", "dataset": "medqa", "condition": "adaptive", "pred": null, "answer": "B", "correct": 0, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 0, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0033", "dataset": "medqa", "condition": "closed_book", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0033", "dataset": "medqa", "condition": "naive_all", "pred": null, "answer": "B", "correct": 0, "tokens": 1094, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0033", "dataset": "medqa", "condition": "adaptive", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 96, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0510", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0510", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1142, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0510", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 97, "n_kept": 0, "calls": 1}
+{"qid": "medqa:1136", "dataset": "medqa", "condition": "closed_book", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1136", "dataset": "medqa", "condition": "naive_all", "pred": "D", "answer": "D", "correct": 1, "tokens": 885, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1136", "dataset": "medqa", "condition": "adaptive", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 96, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0008", "dataset": "medqa", "condition": "closed_book", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0008", "dataset": "medqa", "condition": "naive_all", "pred": "B", "answer": "B", "correct": 1, "tokens": 1054, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0008", "dataset": "medqa", "condition": "adaptive", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 98, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0765", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0765", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 1044, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0765", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 70, "n_kept": 0, "calls": 1}
+{"qid": "medqa:1166", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1166", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 862, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1166", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 92, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0900", "dataset": "medqa", "condition": "closed_book", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0900", "dataset": "medqa", "condition": "naive_all", "pred": "B", "answer": "B", "correct": 1, "tokens": 1042, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0900", "dataset": "medqa", "condition": "adaptive", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 98, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0747", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0747", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 1182, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0747", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 90, "n_kept": 0, "calls": 1}
+{"qid": "medqa:1058", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1058", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 1062, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1058", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 92, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0026", "dataset": "medqa", "condition": "closed_book", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0026", "dataset": "medqa", "condition": "naive_all", "pred": "D", "answer": "D", "correct": 1, "tokens": 805, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0026", "dataset": "medqa", "condition": "adaptive", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 99, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0951", "dataset": "medqa", "condition": "closed_book", "pred": null, "answer": "C", "correct": 0, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0951", "dataset": "medqa", "condition": "naive_all", "pred": null, "answer": "C", "correct": 0, "tokens": 1201, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0951", "dataset": "medqa", "condition": "adaptive", "pred": null, "answer": "C", "correct": 0, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 0, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0824", "dataset": "medqa", "condition": "closed_book", "pred": null, "answer": "A", "correct": 0, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0824", "dataset": "medqa", "condition": "naive_all", "pred": null, "answer": "A", "correct": 0, "tokens": 987, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0824", "dataset": "medqa", "condition": "adaptive", "pred": null, "answer": "A", "correct": 0, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 0, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0121", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0121", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1072, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0121", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 99, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0336", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0336", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1068, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0336", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 1068, "pool_size": 5, "mode": "full_fallback", "confidence": 60, "n_kept": 5, "calls": 3}
+{"qid": "medqa:0897", "dataset": "medqa", "condition": "closed_book", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0897", "dataset": "medqa", "condition": "naive_all", "pred": "B", "answer": "B", "correct": 1, "tokens": 1231, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0897", "dataset": "medqa", "condition": "adaptive", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 98, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0463", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0463", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1184, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0463", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 82, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0350", "dataset": "medqa", "condition": "closed_book", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0350", "dataset": "medqa", "condition": "naive_all", "pred": "B", "answer": "B", "correct": 1, "tokens": 1032, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0350", "dataset": "medqa", "condition": "adaptive", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 78, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0757", "dataset": "medqa", "condition": "closed_book", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0757", "dataset": "medqa", "condition": "naive_all", "pred": "D", "answer": "D", "correct": 1, "tokens": 1126, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0757", "dataset": "medqa", "condition": "adaptive", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 98, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0899", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0899", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 1152, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0899", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 88, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0755", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0755", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 1186, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0755", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 70, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0689", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0689", "dataset": "medqa", "condition": "naive_all", "pred": null, "answer": "C", "correct": 0, "tokens": 1172, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0689", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "C", "correct": 0, "tokens": 248, "pool_size": 5, "mode": "marginal", "confidence": 65, "n_kept": 1, "calls": 3}
+{"qid": "medqa:0469", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0469", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1176, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0469", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 96, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0294", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0294", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1028, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0294", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 92, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0989", "dataset": "medqa", "condition": "closed_book", "pred": null, "answer": "B", "correct": 0, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0989", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "B", "correct": 0, "tokens": 1141, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0989", "dataset": "medqa", "condition": "adaptive", "pred": null, "answer": "B", "correct": 0, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 0, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0413", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0413", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 967, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0413", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 72, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0482", "dataset": "medqa", "condition": "closed_book", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0482", "dataset": "medqa", "condition": "naive_all", "pred": "B", "answer": "B", "correct": 1, "tokens": 1035, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0482", "dataset": "medqa", "condition": "adaptive", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 98, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0476", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0476", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 1086, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0476", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 100, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0359", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0359", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 935, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0359", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 97, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0483", "dataset": "medqa", "condition": "closed_book", "pred": "B", "answer": "C", "correct": 0, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0483", "dataset": "medqa", "condition": "naive_all", "pred": "B", "answer": "C", "correct": 0, "tokens": 1172, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0483", "dataset": "medqa", "condition": "adaptive", "pred": "B", "answer": "C", "correct": 0, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 90, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0061", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0061", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1093, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0061", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 100, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0753", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0753", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 1086, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0753", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 99, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0149", "dataset": "medqa", "condition": "closed_book", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0149", "dataset": "medqa", "condition": "naive_all", "pred": "D", "answer": "D", "correct": 1, "tokens": 1162, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0149", "dataset": "medqa", "condition": "adaptive", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 75, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0079", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0079", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 1186, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0079", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 96, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0817", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0817", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 1106, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0817", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 97, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0866", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0866", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1025, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0866", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 99, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0315", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0315", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1211, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0315", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 97, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0263", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0263", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 984, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0263", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 75, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0789", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0789", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 1147, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0789", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 92, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0648", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0648", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 873, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0648", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 99, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0605", "dataset": "medqa", "condition": "closed_book", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0605", "dataset": "medqa", "condition": "naive_all", "pred": "B", "answer": "B", "correct": 1, "tokens": 1135, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0605", "dataset": "medqa", "condition": "adaptive", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 95, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0645", "dataset": "medqa", "condition": "closed_book", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0645", "dataset": "medqa", "condition": "naive_all", "pred": null, "answer": "B", "correct": 0, "tokens": 1156, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0645", "dataset": "medqa", "condition": "adaptive", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 88, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0772", "dataset": "medqa", "condition": "closed_book", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0772", "dataset": "medqa", "condition": "naive_all", "pred": "D", "answer": "D", "correct": 1, "tokens": 1094, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0772", "dataset": "medqa", "condition": "adaptive", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 97, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0950", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0950", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 929, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0950", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 88, "n_kept": 0, "calls": 1}
+{"qid": "medqa:1035", "dataset": "medqa", "condition": "closed_book", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1035", "dataset": "medqa", "condition": "naive_all", "pred": "B", "answer": "B", "correct": 1, "tokens": 1078, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1035", "dataset": "medqa", "condition": "adaptive", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 99, "n_kept": 0, "calls": 1}
+{"qid": "medqa:1073", "dataset": "medqa", "condition": "closed_book", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1073", "dataset": "medqa", "condition": "naive_all", "pred": "D", "answer": "D", "correct": 1, "tokens": 1083, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1073", "dataset": "medqa", "condition": "adaptive", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 98, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0525", "dataset": "medqa", "condition": "closed_book", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0525", "dataset": "medqa", "condition": "naive_all", "pred": "D", "answer": "D", "correct": 1, "tokens": 1093, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0525", "dataset": "medqa", "condition": "adaptive", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 96, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0223", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0223", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1116, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0223", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 98, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0285", "dataset": "medqa", "condition": "closed_book", "pred": "D", "answer": "C", "correct": 0, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0285", "dataset": "medqa", "condition": "naive_all", "pred": "D", "answer": "C", "correct": 0, "tokens": 1064, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0285", "dataset": "medqa", "condition": "adaptive", "pred": "D", "answer": "C", "correct": 0, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 90, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0096", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0096", "dataset": "medqa", "condition": "naive_all", "pred": null, "answer": "A", "correct": 0, "tokens": 1036, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0096", "dataset": "medqa", "condition": "adaptive", "pred": null, "answer": "A", "correct": 0, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 0, "n_kept": 0, "calls": 1}
+{"qid": "medqa:1146", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1146", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 920, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1146", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 85, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0039", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0039", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1022, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0039", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 97, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0556", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0556", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 992, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0556", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 99, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0590", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0590", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 927, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0590", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 96, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0623", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0623", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1054, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0623", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 100, "n_kept": 0, "calls": 1}
+{"qid": "medqa:1070", "dataset": "medqa", "condition": "closed_book", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1070", "dataset": "medqa", "condition": "naive_all", "pred": "D", "answer": "D", "correct": 1, "tokens": 1092, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1070", "dataset": "medqa", "condition": "adaptive", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 99, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0152", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0152", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1142, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0152", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 88, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0589", "dataset": "medqa", "condition": "closed_book", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0589", "dataset": "medqa", "condition": "naive_all", "pred": "D", "answer": "D", "correct": 1, "tokens": 1144, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0589", "dataset": "medqa", "condition": "adaptive", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 95, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0260", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0260", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 1060, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0260", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 85, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0067", "dataset": "medqa", "condition": "closed_book", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0067", "dataset": "medqa", "condition": "naive_all", "pred": "B", "answer": "B", "correct": 1, "tokens": 1152, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0067", "dataset": "medqa", "condition": "adaptive", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 99, "n_kept": 0, "calls": 1}
+{"qid": "medqa:1098", "dataset": "medqa", "condition": "closed_book", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1098", "dataset": "medqa", "condition": "naive_all", "pred": "D", "answer": "D", "correct": 1, "tokens": 982, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1098", "dataset": "medqa", "condition": "adaptive", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 96, "n_kept": 0, "calls": 1}
+{"qid": "medqa:1040", "dataset": "medqa", "condition": "closed_book", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1040", "dataset": "medqa", "condition": "naive_all", "pred": "B", "answer": "B", "correct": 1, "tokens": 1157, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1040", "dataset": "medqa", "condition": "adaptive", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 88, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0719", "dataset": "medqa", "condition": "closed_book", "pred": null, "answer": "A", "correct": 0, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0719", "dataset": "medqa", "condition": "naive_all", "pred": null, "answer": "A", "correct": 0, "tokens": 772, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0719", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 90, "n_kept": 0, "calls": 1}
+{"qid": "medqa:1237", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1237", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1110, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1237", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 88, "n_kept": 0, "calls": 1}
+{"qid": "medqa:1213", "dataset": "medqa", "condition": "closed_book", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1213", "dataset": "medqa", "condition": "naive_all", "pred": "D", "answer": "D", "correct": 1, "tokens": 1073, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1213", "dataset": "medqa", "condition": "adaptive", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 98, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0878", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0878", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 1241, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0878", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 98, "n_kept": 0, "calls": 1}
+{"qid": "medqa:1158", "dataset": "medqa", "condition": "closed_book", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1158", "dataset": "medqa", "condition": "naive_all", "pred": "D", "answer": "D", "correct": 1, "tokens": 1194, "pool_size": 5, "calls": 1}
+{"qid": "medqa:1158", "dataset": "medqa", "condition": "adaptive", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 90, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0749", "dataset": "medqa", "condition": "closed_book", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0749", "dataset": "medqa", "condition": "naive_all", "pred": "C", "answer": "C", "correct": 1, "tokens": 1188, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0749", "dataset": "medqa", "condition": "adaptive", "pred": "C", "answer": "C", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 88, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0371", "dataset": "medqa", "condition": "closed_book", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0371", "dataset": "medqa", "condition": "naive_all", "pred": "A", "answer": "A", "correct": 1, "tokens": 1239, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0371", "dataset": "medqa", "condition": "adaptive", "pred": "A", "answer": "A", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 98, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0849", "dataset": "medqa", "condition": "closed_book", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0849", "dataset": "medqa", "condition": "naive_all", "pred": "D", "answer": "D", "correct": 1, "tokens": 1054, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0849", "dataset": "medqa", "condition": "adaptive", "pred": "D", "answer": "D", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 90, "n_kept": 0, "calls": 1}
+{"qid": "medqa:0617", "dataset": "medqa", "condition": "closed_book", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0617", "dataset": "medqa", "condition": "naive_all", "pred": "B", "answer": "B", "correct": 1, "tokens": 885, "pool_size": 5, "calls": 1}
+{"qid": "medqa:0617", "dataset": "medqa", "condition": "adaptive", "pred": "B", "answer": "B", "correct": 1, "tokens": 0, "pool_size": 5, "mode": "closed_book", "confidence": 99, "n_kept": 0, "calls": 1}

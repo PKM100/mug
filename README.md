@@ -56,6 +56,7 @@ and spends your API keys.
 - [Auditing a RAG system](docs/audit.md): audit proxy (gate and shadow modes) and batch audit
 - [Replay, evaluation and paper](docs/evaluation.md): recorded cases, experiment harness, demo paper
 - [Code layout](docs/architecture.md)
+- [MUG paper experiments](experiments/mug/README.md): research harness and per-question logs for the method paper
 
 Tests: `cd backend && .venv/bin/pytest -q` (offline).
 
