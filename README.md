@@ -5,7 +5,7 @@ when it changes the model's answer, and optionally only when a verifier finds a 
 answer. This repo serves MUG as a medical Q&A app with a full trace of every decision, and as an audit proxy for
 existing RAG systems.
 
-**[Website and live replay demo →](https://pkm100.github.io/mug/)**
+**[Website and live replay demo →](https://pkm100.github.io/mug/)** · **[Paper (arXiv:2612.09200) →](https://arxiv.org/abs/2612.09200)**
 
 > ⚠️ Research prototype. Not medical advice. Do not use for clinical decisions.
 
@@ -56,9 +56,24 @@ and spends your API keys.
 - [Auditing a RAG system](docs/audit.md): audit proxy (gate and shadow modes) and batch audit
 - [Replay, evaluation and paper](docs/evaluation.md): recorded cases, experiment harness, demo paper
 - [Code layout](docs/architecture.md)
-- [MUG paper experiments](experiments/mug/README.md): research harness and per-question logs for the method paper
+- [MUG paper experiments](experiments/mug/README.md): research harness and per-question logs for the method paper ([arXiv:2612.09200](https://arxiv.org/abs/2612.09200))
+- Follow-up study on verifying support: [PKM100/influence-not-support](https://github.com/PKM100/influence-not-support)
 
 Tests: `cd backend && .venv/bin/pytest -q` (offline).
+
+## Citation
+
+```bibtex
+@misc{murali2026mug,
+  title         = {Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance},
+  author        = {Murali, Prashanth Kumar},
+  year          = {2026},
+  eprint        = {2612.09200},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2612.09200}
+}
+```
 
 ## License
 
